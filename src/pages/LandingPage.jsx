@@ -11,7 +11,7 @@ const LandingPage = () => {
       {/* =========================
           MOBILE
           ========================= */}
-      <div className="block lg:hidden">
+      <div className="block md:hidden">
         <Hero />
         <BetterFood />
         <Waiting />
@@ -21,9 +21,9 @@ const LandingPage = () => {
       </div>
 
       {/* =========================
-          DESKTOP
+          DESKTOP / TABLET
           ========================= */}
-      <div className="hidden lg:block">
+      <div className="hidden md:block">
         <Hero />
         <BetterFood />
         <Waiting />

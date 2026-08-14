@@ -283,7 +283,7 @@ const Hero = () => {
                                 items-center
                                 justify-center
                                 rounded-[10px]
-                                bg-red-400
+                                bg-blue-700
                                 px-4
                                 py-2
                                 text-[18px]
@@ -294,7 +294,7 @@ const Hero = () => {
                                 transition-all
                                 duration-300
                                 ease-in-out
-                                hover:bg-red-500
+                                hover:bg-blue-900
                                 hover:-translate-y-1
                                 hover:shadow-lg
                                 active:translate-y-0

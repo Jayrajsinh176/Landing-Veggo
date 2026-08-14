@@ -430,7 +430,7 @@ const BetterFood = () => {
                         better-food-burger
                         absolute
                         left-0
-                        top-8
+                        top-6
                         z-10
                         w-24
                         object-contain
@@ -438,7 +438,7 @@ const BetterFood = () => {
                         xs:left-[2%]
                         xs:top-[2%]
 
-                        sm:left-[7%]
+                        sm:left-[6%]
                         sm:top-[18%]
                         sm:w-[125px]
 
@@ -496,7 +496,7 @@ const BetterFood = () => {
                         better-food-pizza
                         absolute
                         right-10
-                        top-[42%]
+                        top-[44%]
                         z-10
                         w-20
                         object-contain

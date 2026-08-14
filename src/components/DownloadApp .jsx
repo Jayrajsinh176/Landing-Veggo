@@ -52,7 +52,7 @@ const DownloadApp = () => {
         .download-visible .download-phone-animation {
           animation:
             downloadPhoneEnter
-            800ms
+            1200ms
             cubic-bezier(0.16, 1, 0.3, 1)
             forwards;
         }
@@ -639,6 +639,7 @@ const DownloadApp = () => {
                   sm:h-[270px]
                   sm:w-[198px]
                   sm:translate-y-[120px]
+                    md:translate-y-[70px]
                 "
               >
                 <div
