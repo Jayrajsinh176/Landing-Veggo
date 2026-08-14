@@ -620,16 +620,17 @@ const Waiting = () => {
               MOBILE FEATURES
           ================================================= */}
 
-          <div
-            className="
-              mt-6
-              grid
-              w-full
-              max-w-[360px]
-              grid-cols-2
-              gap-4
-            "
-          >
+       <div
+  className="
+    mt-6
+    grid
+    w-full
+    max-w-[360px]
+    grid-cols-2
+    justify-items-center
+    gap-4
+  "
+>
             {/* ROW 1 */}
 
             <FeatureCard

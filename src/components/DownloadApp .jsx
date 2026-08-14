@@ -630,7 +630,7 @@ const DownloadApp = () => {
                   relative
                   h-[240px]
                   w-[178px]
-                  translate-y-[108px]
+              translate-y-[70px]
                   rounded-[34px]
                   border-[6px]
                   border-[#111827]
