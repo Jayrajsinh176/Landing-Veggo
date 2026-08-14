@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@400;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@keyframes locationFlip1 {
+  0%,
+  40% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  50%,
+  90% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes locationFlip2 {
+  0%,
+  40% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+
+  50%,
+  90% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+
+.animate-location-flip {
+  animation: locationFlip1 4s ease-in-out infinite;
+}
+
+.animate-location-flip-delay {
+  animation: locationFlip2 4s ease-in-out infinite;
+}
+
+/* =========================================
+   VEGGO ECOSYSTEM
+   MOBILE CURVE EFFECT
+========================================= */
+
+.veggo-apps-grid {
+  position: relative;
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+  .veggo-apps-grid {
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+
+  .veggo-app-card {
+    position: relative;
+    transform-origin: center center;
+
+    transition:
+      transform 0.45s ease,
+      box-shadow 0.45s ease,
+      border-color 0.45s ease;
+  }
+
+  /* First card */
+  .veggo-card-1 {
+    width: calc(100% - 8px);
+    transform: translateX(-6px) rotate(-1.2deg);
+  }
+
+  /* Middle card */
+  .veggo-card-2 {
+    width: 100%;
+    transform: translateX(0) rotate(0deg);
+  }
+
+  /* Third card */
+  .veggo-card-3 {
+    width: calc(100% - 8px);
+    transform: translateX(6px) rotate(1.2deg);
+  }
+
+  /*
+    Slight overlap creates the
+    flowing / curved composition
+  */
+
+  .veggo-card-1 {
+    margin-bottom: -4px;
+  }
+
+  .veggo-card-2 {
+    margin-top: -2px;
+    margin-bottom: -2px;
+  }
+
+  .veggo-card-3 {
+    margin-top: -4px;
+  }
+
+  .veggo-card-1:hover,
+  .veggo-card-2:hover,
+  .veggo-card-3:hover {
+    transform: translateY(-5px) rotate(0deg);
+  }
+}
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 420px) {
+  .veggo-app-card {
+    min-height: 455px;
+    border-radius: 24px;
+  }
+
+  .veggo-card-1 {
+    width: calc(100% - 6px);
+    transform: translateX(-4px) rotate(-1deg);
+  }
+
+  .veggo-card-2 {
+    width: 100%;
+    transform: translateX(0) rotate(0deg);
+  }
+
+  .veggo-card-3 {
+    width: calc(100% - 6px);
+    transform: translateX(4px) rotate(1deg);
+  }
+}
+
+/* =========================================
+   TABLET + DESKTOP
+========================================= */
+
+@media (min-width: 768px) {
+  .veggo-app-card {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  .veggo-app-card:hover {
+    transform: translateY(-9px);
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .veggo-app-card,
+  .veggo-app-card * {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .veggo-card-1,
+  .veggo-card-2,
+  .veggo-card-3 {
+    transform: none !important;
+  }
+}
+
+.hero-logo-hover {
+    transition: transform 300ms ease;
+}
+
+.hero-logo-hover:hover {
+    transform: scale(1.04);
+}
+
